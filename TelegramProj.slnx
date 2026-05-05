@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TelegramServer/TelegramServer/TelegramServer.csproj" />
+  <Project Path="TelegramProj/TelegramProj.csproj" />
+</Solution>
